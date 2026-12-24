@@ -1,0 +1,27 @@
+# Kredensial, cookie, dan artefak mentah (jangan di-commit)
+strix-config.json
+strix-siap-instruction.md
+strix-run.log
+strix_runs/
+recon/
+.playwright-mcp/
+profile-page-source.html
+REPORT.md
+/state_siap*.json
+cookie_line.txt
+cookies*.txt
+*.cookie
+.env
+.env.*
+
+# Salinan kerja laporan (versi yang dipublikasikan ada di docs/)
+/LAPORAN_SIAP_AKADEMIS_IRS.md
+/LAPORAN_SIAP_STRIX.md
+/lampiran_endpoint_akademis_irs.csv
+
+# Runtime dan dependensi
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/

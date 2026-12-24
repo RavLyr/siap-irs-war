@@ -1,0 +1,44 @@
+area,method,path,params,state_changing,evidence,notes
+IRS,POST,/irs/mhs/irs/kartu_transkrip_ajax,status,no,STATIS,Inline JS POST + status; walkthrough index mencatat GET; perlu verifikasi
+IRS,GET,/irs/mhs/irs/kartu_transkrip/terbaik,,no,STATIS,Tautan transkrip terbaik
+IRS,GET,/irs/mhs/irs/kartu_transkrip/lengkap,,no,STATIS,Tombol transkrip lengkap
+IRS,GET,/irs/mhs/irs/kartu_transkrip/inggris,,no,STATIS,Tombol transkrip inggris
+IRS,GET,/irs/mhs/irs/report_pdf,tidak terlihat,no,STATIS,Ekspor PDF; parameter tidak terlihat
+IRS,POST,/irs/mhs/irs/get_irs,ta;smt_ambil;smt,no,STATIS,Isian IRS per semester
+IRS,POST,/irs/mhs/irs/get_khs,ta;smt_ambil;smt,no,STATIS,KHS per semester
+IRS,POST,/irs/mhs/irs/get_total_sks,ta;smt_ambil;smt,no,STATIS,Ringkasan SKS per semester
+IRS,POST,/irs/mhs/irs/ajax_irs_data_makul_lain,tidak terlihat,no,STATIS,Daftar mata kuliah lain
+IRS,POST,/irs/mhs/irs/ajax_irs_data/list,include_makul;requested_makul,no,STATIS,DataTables AJAX metadata
+IRS,POST,/irs/mhs/irs/ajax_irs_data/table,include_makul;requested_makul,no,STATIS,DataTables AJAX rows
+IRS,POST,/irs/mhs/irs/ajax_irs_data/include_makul_list,(dikomentari),no,STATIS,Handler dikomentari di inline JS
+IRS,GET,/irs/mhs/irs/ajax_irs_diambil,{},no,STATIS,Daftar IRS yang sudah diambil
+IRS,POST,/irs/mhs/irs/get_ruang_irs,id_trx_mata_kuliah_semester,no,STATIS,Info ruang
+IRS,POST,/irs/mhs/irs/get_pengampu_irs,id_trx_mata_kuliah_semester,no,STATIS,Info dosen pengampu
+IRS,POST,/irs/mhs/irs/get_verifikasi_transkrip,nim,no,STATIS,Modal verifikasi transkrip; nim dari klien
+IRS,POST,/irs/mhs/irs/verifikasi_transkrip,nim,yes,STATIS,Kandidat tulis; tidak dipanggil
+IRS,POST,/irs/mhs/irs/ajax_update_flag_validasi,flag_validasi,yes,STATIS,Handler change .flag_validasi; tidak dipanggil
+IRS,POST,/irs/mhs/irs/proses_irs,id_mata_kuliah_semester,yes,STATIS,Kandidat tulis; tidak dipanggil
+IRS,POST,/irs/mhs/irs/proses_unirs,id_mata_kuliah_semester,yes,STATIS,Kandidat tulis; tidak dipanggil
+Nilai,POST,/mahasiswa/mhs/profile/get_detail_nilai,id,no,STATIS,Modal Detail Nilai; id record dari klien
+Heregistrasi,GET,/herreg/mhs/home,-,no,TERAMATI,Halaman status/riwayat
+Heregistrasi,POST,/herreg/mhs/home,tos_agreed,yes,STATIS,Form #web_form_setaktif; tidak disubmit
+API Heregistrasi,GET,https://api.siap.undip.ac.id/v2/heregistrasi/status,- (Bearer JWT),no,STATIS,Host di luar scope asli
+API Heregistrasi,GET,https://api.siap.undip.ac.id/v2/heregistrasi/history,- (Bearer JWT),no,STATIS,Host di luar scope asli
+API Heregistrasi,POST,https://api.siap.undip.ac.id/v2/heregistrasi/submit,serialized #web_form_setaktif (Bearer JWT),yes,STATIS,Host di luar scope asli; tidak dipanggil
+API Heregistrasi,DELETE,https://api.siap.undip.ac.id/v2/heregistrasi/pengajuan_cuti,id,yes,STATIS,Host di luar scope asli; tidak dipanggil
+API Heregistrasi,GET,https://api.siap.undip.ac.id/v2/heregistrasi/pengajuan_cuti/{id},id,no,STATIS,Approval history; host di luar scope asli
+Evaluasi,POST,/evaluasi_perkuliahan/mhs/evaluasi/ajax/get-kuisioner,nim;id_dosen;id_mks,no,STATIS,nim dikirim dari klien
+Evaluasi,POST,/evaluasi_perkuliahan/mhs/evaluasi/ajax/simpan-kuisioner,data_jawaban,yes,STATIS,JSON string; tidak dipanggil
+SKPI,POST,/ijazah/mhs/skpi/getModalPengajuan,pengajuan;id,no,STATIS,Modal pengajuan
+SKPI,GET,/ijazah/mhs/skpi/getDataPt,nama_pt,no,STATIS,Select2 daftar perguruan tinggi
+Jadwal Kuliah,POST,/jadwal_mahasiswa/mhs/jadwal/get_jadwal,tidak terlihat,no,TERAMATI,200 OK; URL dipanggil dengan // ganda
+Jadwal Kuliah,POST,/jadwal_mahasiswa/mhs/jadwal/get_absen,id;tipe_mk,no,STATIS,Tidak dipanggil
+Jadwal Kuliah,GET,/jadwal_mahasiswa/mhs/jadwal/jadwal_ptm,,no,TERAMATI,Tautan halaman
+Jadwal Dosen,GET,/master_perkuliahan/mhs/penjadwalan/dosen,idDosen;output=print|xlsx,no,TERAMATI,Form GET web_toolspanel
+Kalender,GET,/kalender_akademik/mhs/kalender_akademik,ta;smt (hidden),no,TERAMATI,Judul template ADMIN
+Dokumen,GET,/mahasiswa/mhs/dokumen/getModalFormDokumen,-,no,STATIS,Modal form dokumen
+Dokumen,POST,/mahasiswa/mhs/dokumen/getModalFormDokumen,id_dokumen,no,STATIS,Modal form dokumen (POST)
+Dokumen,POST,/mahasiswa/mhs/dokumen/viewDokumen,id_dokumen,no,STATIS,Lihat dokumen
+Dokumen,POST,/mahasiswa/mhs/dokumen/hapusDokumen,id_dokumen,yes,STATIS,Hapus dokumen; tidak dipanggil
+Absensi,POST,/master_perkuliahan/mhs/absensi/process/,token,yes,STATIS,Token QR; tidak dipanggil
+Dashboard,POST,/pages/mhs/Dashboard/get_kartu_ptm,tidak terlihat,no,STATIS,Dipanggil dari halaman dashboard/profile

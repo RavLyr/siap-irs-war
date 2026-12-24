@@ -1,0 +1,29 @@
+{
+  "targets": [
+    {
+      "name": "Rekayasa Perangkat Lunak",
+      "makul_id": "56598",
+      "class": "A",
+      "priority": 1
+    },
+    {
+      "name": "Praktikum Sistem Basis Data",
+      "makul_id": "56602",
+      "class": "A",
+      "priority": 2
+    },
+    {
+      "name": "Praktikum Sistem Digital Lanjut",
+      "makul_id": "56607",
+      "class": "A",
+      "priority": 3
+    }
+  ],
+  "prefer_free_quota": true,
+  "poll_seconds": 0.4,
+  "max_wait_seconds": 3600,
+  "attack_timeout_seconds": 120,
+  "attempts_per_target": 8,
+  "retry_delay": 0.25,
+  "delay_between_courses": 0.05
+}

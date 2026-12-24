@@ -1,0 +1,8 @@
+{
+  "name": "siap-irs-war",
+  "private": true,
+  "description": "Pengambil cookie sesi SIAP UNDIP via Playwright (SSO + Microsoft OAuth)",
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}
